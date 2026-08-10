@@ -1,4 +1,4 @@
-# 📱 SauceDemo Mobile Automation Framework
+# 📱 SauceDemo Mobile Automation 
 
 ## 🎯 Objective
 This project demonstrates a modular mobile test automation framework built using **Page Object Model (POM)** in **Java** with **Appium v2.x**.  
