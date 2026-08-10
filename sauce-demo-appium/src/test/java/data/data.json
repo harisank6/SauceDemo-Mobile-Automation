@@ -1,0 +1,18 @@
+[
+  {
+    "username": "bod@example.com",
+    "password": "10000000",
+    "fullname": "Harisankar R Nair",
+    "address1": "sampleaddress1",
+    "address2": "sampleaddress2",
+    "city": "Thrissur",
+    "state": "Kerala",
+    "zipcode": "123456",
+    "country": "India",
+    "cardnumber": "3258125675687891",
+    "expdate": "03/25",
+    "securitycode": "123",
+    "wrongpassword": "badpassword",
+    "wrongusername": "wrong@example.com"
+  }
+]
